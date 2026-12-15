@@ -2,9 +2,10 @@ import "dotenv/config";
 
 /** Your brand. Change these and every slide changes with them. */
 export const BRAND = {
-  handle: process.env.IG_HANDLE || "@rahulyadavai",
-  name: process.env.BRAND_NAME || "Rahul Yadav AI",
-  website: process.env.BRAND_WEBSITE || "rahulyadavai.com",
+  handle: process.env.IG_HANDLE || "@nexo_ra1111",
+  name: process.env.BRAND_NAME || "Nexora",
+  // Mentioned in captions as "link in bio" (your premium AI resources)
+  bioOffer: process.env.BIO_OFFER || "AI Engineering Mastery: 48 PDFs + 500 interview Q&A",
   // Slide colours
   bg: "#0B0F1A",
   card: "#131A2B",

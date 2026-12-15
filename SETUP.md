@@ -41,7 +41,7 @@ https://console.anthropic.com → **API Keys → Create Key** पर जाक�
    - `IG_ACCESS_TOKEN`
    - `IG_USER_ID`
    - `GH_PAT`: GitHub → Settings → Developer settings → Fine-grained token बनाएँ। उसे सिर्फ़ इसी repo का access दें, और **Secrets: Read and write** permission दें। इसकी मदद से एजेंट हर 15 दिन में Instagram token खुद रिन्यू करता है, वरना token 60 दिन में एक्सपायर हो जाता है।
-4. उसी पेज पर **Variables** टैब में `IG_HANDLE` = आपका Instagram handle (जैसे `@rahulyadavai`) डालें।
+4. उसी पेज पर **Variables** टैब में `IG_HANDLE` = आपका Instagram handle (जैसे `@nexo_ra1111`) डालें।
 
 ## Step 5 — पहला टेस्ट
 Repo → **Actions → Instagram post → Run workflow** दबाएँ। 3–5 मिनट में पोस्ट Instagram पर आ जानी चाहिए।

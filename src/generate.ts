@@ -42,7 +42,8 @@ What makes a post win:
 - Every slide teaches one thing, in simple words, with a concrete example or analogy. No filler, no hype words, no emojis spam (max 1 per slide).
 - Slides are short: they must fit on a 1080x1350 image in large text.
 - The post is accurate. Never invent facts, numbers, product names, dates or quotes. For news, use only what the research notes support; if unsure, leave it out.
-- The caption ends with a question that invites comments, then "Save karo + follow ${BRAND.handle} for daily AI".`;
+- The caption ends with a question that invites comments, then "Save karo + follow ${BRAND.handle} for daily AI".
+- On interview-question and concept posts, add one soft line before the CTA pointing to the bio link: "${BRAND.bioOffer} — link in bio". Never on news posts, never pushy.`;
 
 /** News posts need fresh facts: search the web first, then write from the notes. */
 async function researchNews(recentTopics: string[]): Promise<string> {
