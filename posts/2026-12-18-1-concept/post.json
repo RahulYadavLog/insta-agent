@@ -1,0 +1,82 @@
+{
+  "topic": "RAG (Retrieval-Augmented Generation) explained simply",
+  "hook": "RAG 60 second mein samjho",
+  "subtitle": "ChatGPT ko apne data par answer kaise karwate hain",
+  "tag": "CONCEPT",
+  "slides": [
+    {
+      "title": "Problem: LLM ko sab nahi pata",
+      "body": "LLM sirf training data se seekhta hai. Aapki company ke private docs ya latest info use nahi pata hoti.",
+      "bullets": [
+        "Private data ka access nahi",
+        "Training cutoff ke baad ki info nahi",
+        "Pata na ho to galat answer bana sakta hai"
+      ],
+      "code": ""
+    },
+    {
+      "title": "RAG kya hota hai?",
+      "body": "RAG matlab Retrieval-Augmented Generation. Pehle relevant info dhundo, phir LLM ko do. Jaise open-book exam.",
+      "bullets": [],
+      "code": ""
+    },
+    {
+      "title": "Step 1: Indexing",
+      "body": "Documents ko chhote chunks mein todte hain. Har chunk ka embedding banta hai aur vector database mein store hota hai.",
+      "bullets": [
+        "Docs → chunks",
+        "Chunks → embeddings",
+        "Embeddings → vector DB"
+      ],
+      "code": ""
+    },
+    {
+      "title": "Step 2: Retrieval",
+      "body": "User ka question bhi embedding banta hai. Database se sabse similar top-k chunks nikalte hain.",
+      "bullets": [],
+      "code": ""
+    },
+    {
+      "title": "Step 3: Generation",
+      "body": "Prompt mein retrieved chunks aur question dono daalte hain. LLM unhi chunks ke basis par answer likhta hai.",
+      "bullets": [],
+      "code": "Context: <chunks>\nQuestion: <user query>\nSirf context se answer do."
+    },
+    {
+      "title": "Poora flow ek nazar mein",
+      "body": "Ye pipeline har RAG app ka base hai.",
+      "bullets": [],
+      "code": "Question\n→ Embedding\n→ Vector DB search\n→ Top-k chunks\n→ LLM + prompt\n→ Answer"
+    },
+    {
+      "title": "Dhyan rakho",
+      "body": "RAG hallucination kam karta hai, poori tarah khatam nahi. Kharab chunking ka matlab kharab retrieval, aur kharab answer.",
+      "bullets": [
+        "Chunk size sahi rakho",
+        "Retrieval quality alag se test karo"
+      ],
+      "code": ""
+    }
+  ],
+  "cta": "Save karo + follow @nexo_ra1111 for daily AI",
+  "caption": "RAG ek line mein: LLM ko answer dene se pehle sahi documents padhwao.\n\nLLM ko aapka private data nahi pata hota.\nRAG mein docs ko chunks mein todke embeddings banate hain.\nQuestion aane par similar chunks vector DB se nikalte hain.\nUnhe prompt mein daalke LLM se answer likhwate hain.\nIsse answers aapke data par based hote hain aur hallucination kam hota hai.\n\nAapne abhi tak RAG mein sabse badi dikkat kya face ki: chunking, retrieval ya evaluation? Comment mein batao.\n\nAI Engineering Mastery: 48 PDFs + 500 interview Q&A — link in bio\n\nSave karo + follow @nexo_ra1111 for daily AI",
+  "hashtags": [
+    "rag",
+    "retrievalaugmentedgeneration",
+    "llm",
+    "generativeai",
+    "artificialintelligence",
+    "machinelearning",
+    "vectordatabase",
+    "embeddings",
+    "aiengineering",
+    "promptengineering",
+    "chatgpt",
+    "aiforbeginners",
+    "learnai",
+    "techindia",
+    "developers",
+    "interviewprep"
+  ],
+  "sources": []
+}

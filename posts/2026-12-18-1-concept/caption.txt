@@ -1,0 +1,15 @@
+RAG ek line mein: LLM ko answer dene se pehle sahi documents padhwao.
+
+LLM ko aapka private data nahi pata hota.
+RAG mein docs ko chunks mein todke embeddings banate hain.
+Question aane par similar chunks vector DB se nikalte hain.
+Unhe prompt mein daalke LLM se answer likhwate hain.
+Isse answers aapke data par based hote hain aur hallucination kam hota hai.
+
+Aapne abhi tak RAG mein sabse badi dikkat kya face ki: chunking, retrieval ya evaluation? Comment mein batao.
+
+AI Engineering Mastery: 48 PDFs + 500 interview Q&A — link in bio
+
+Save karo + follow @nexo_ra1111 for daily AI
+
+#rag #retrievalaugmentedgeneration #llm #generativeai #artificialintelligence #machinelearning #vectordatabase #embeddings #aiengineering #promptengineering #chatgpt #aiforbeginners #learnai #techindia #developers #interviewprep
