@@ -1,13 +1,15 @@
 name: Instagram post
 
 on:
-  schedule:
-    # 5 posts a day, times in IST: 09:00, 12:30, 15:30, 18:30, 21:00
-    - cron: "30 3 * * *"
-    - cron: "0 7 * * *"
-    - cron: "0 10 * * *"
-    - cron: "0 13 * * *"
-    - cron: "30 15 * * *"
+  # PAUSED until the Instagram token is connected, so no API credit is spent.
+  # To turn the daily schedule back on, uncomment these lines.
+  # schedule:
+  #   # 5 posts a day, times in IST: 09:00, 12:30, 15:30, 18:30, 21:00
+  #   - cron: "30 3 * * *"
+  #   - cron: "0 7 * * *"
+  #   - cron: "0 10 * * *"
+  #   - cron: "0 13 * * *"
+  #   - cron: "30 15 * * *"
   workflow_dispatch:
     inputs:
       slot:

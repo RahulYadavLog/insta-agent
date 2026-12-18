@@ -1,8 +1,9 @@
 name: Refresh Instagram token
 
 on:
-  schedule:
-    - cron: "0 2 1,15 * *" # twice a month; the token lasts 60 days
+  # PAUSED until the Instagram token is connected.
+  # schedule:
+  #   - cron: "0 2 1,15 * *" # twice a month; the token lasts 60 days
   workflow_dispatch:
 
 jobs:
