@@ -35,7 +35,7 @@ export const LANGUAGE =
   process.env.POST_LANGUAGE ||
   "Hinglish (Hindi written in Roman script mixed with English technical terms), the way Indian tech creators talk";
 
-export const MODEL = process.env.CLAUDE_MODEL || "claude-opus-5-5";
+export const MODEL = process.env.CLAUDE_MODEL || "claude-sonnet-5-5";
 
 export const IG = {
   apiVersion: process.env.IG_API_VERSION || "v23.0",
