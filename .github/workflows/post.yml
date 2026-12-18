@@ -51,11 +51,29 @@ jobs:
           git push
           sleep 20
 
+      # Until the Instagram token is added, posts are only created (ready to
+      # upload by hand from the posts/ folder); publishing is skipped.
       - name: Publish to Instagram
+        if: env.IG_ACCESS_TOKEN != ''
         run: npx tsx src/run.ts publish "${{ steps.prep.outputs.dir }}"
 
+      - name: Show the post (slides + caption)
+        if: always() && steps.prep.outputs.dir != ''
+        run: |
+          DIR="${{ steps.prep.outputs.dir }}"
+          {
+            echo "## Post ready: $DIR"
+            echo "[Open folder](https://github.com/${{ github.repository }}/tree/${{ github.ref_name }}/$DIR)"
+            echo
+            for f in "$DIR"/slide-*.png; do echo "<img src=\"$PUBLIC_IMAGE_BASE_URL/$f\" width=\"240\">"; done
+            echo
+            echo '```'
+            cat "$DIR/caption.txt"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
       - name: Save published id
-        if: success()
+        if: success() && env.IG_ACCESS_TOKEN != ''
         run: |
           git add data
           git commit -m "Published ${{ steps.prep.outputs.dir }}" || true

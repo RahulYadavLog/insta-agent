@@ -38,7 +38,7 @@ export const LANGUAGE =
 export const MODEL = process.env.CLAUDE_MODEL || "claude-sonnet-5-5";
 
 export const IG = {
-  apiVersion: process.env.IG_API_VERSION || "v23.0",
+  apiVersion: process.env.IG_API_VERSION || "v25.0",
   userId: process.env.IG_USER_ID || "",
   token: process.env.IG_ACCESS_TOKEN || "",
 };
